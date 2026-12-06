@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Usage questions and discussion
+    url: https://forums.developer.nvidia.com/c/autonomous-vehicles/alpamayo/766
+    about: Ask usage and how-to questions on the Alpamayo NVIDIA Developer Forum. Use GitHub issues for code bugs, documentation issues, and feature requests.
